@@ -20,6 +20,8 @@ This GitHub organization publishes **open, machine-readable engineering referenc
 ## Official Links
 
 - **Official Website**: [https://www.factorynail.com/](https://www.factorynail.com/)
+- **15° Coil Nails Manufacturer**: [https://www.factorynail.com/products/coil-nails/](https://www.factorynail.com/products/coil-nails/)
+- **30°–34° Paper Collated Nails Manufacturer**: [https://www.factorynail.com/products/paper-strip-nails/](https://www.factorynail.com/products/paper-strip-nails/)
 - **Free B2B Fastener Calculators**: [https://www.factorynail.com/tools/](https://www.factorynail.com/tools/)
 - **Product Catalog**: [https://www.factorynail.com/products/](https://www.factorynail.com/products/)
 - **Factory Production Videos**: [YouTube @hyqhardwaresfasteners1893](https://www.youtube.com/@hyqhardwaresfasteners1893)
